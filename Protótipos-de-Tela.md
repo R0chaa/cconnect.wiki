@@ -1,1 +1,1 @@
-**Link para o Figma:** https://www.figma.com/proto/4sy8ACST66XJyN8ZVUXbm8/Lab-de-Eng-de-Software?type=design&node-id=104-6&t=8PccaMAh70WY6Szz-0&scaling=min-zoom&page-id=104%3A2&starting-point-node-id=104%3A6
+**Link para o Figma:** [Clique aqui](https://www.figma.com/proto/4sy8ACST66XJyN8ZVUXbm8/Lab-de-Eng-de-Software?type=design&node-id=104-6&t=8PccaMAh70WY6Szz-0&scaling=min-zoom&page-id=104%3A2&starting-point-node-id=104%3A6)
