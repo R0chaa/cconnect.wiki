@@ -8,7 +8,7 @@
 * Moradores e funcionários podem apenas visualizar mensagens dentro do fórum de avisos.
 * Um administrador interno pode silenciar outros moradores no fórum de discussões.
 * Apenas administradores e funcionários podem acessar o fórum de administradores.
-* O responsável pela portaria, ao receber um produto, possa notificar os condôminos.
+* O responsável pela portaria, ao receber um produto, possa notificar os condôminos da encomenda.
 * Ao receber uma entrega, o morador confirma o recebimento da encomenda.
 
 
