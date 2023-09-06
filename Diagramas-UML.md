@@ -3,7 +3,7 @@
 
 
 ### Diagrama de classes
-![image](https://github.com/R0chaa/Lab-Eng_Software/assets/88636387/dc8c2788-e652-4701-9bee-87251c130f8a)
+![image](https://github.com/R0chaa/Lab-Eng_Software/assets/88636387/39c41523-f09a-4f28-9a1c-389b8d824915)
 
 ### Diagrama de sequência
 ![image](https://github.com/R0chaa/Lab-Eng_Software/assets/88636387/4a48ab07-93ad-464b-a9f6-10686502442d)
